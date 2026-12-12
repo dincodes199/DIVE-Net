@@ -43,11 +43,18 @@ This loads `model_bestPSNR.pth`, prints PSNR/SSIM for each image and the mean, a
 
 ## Citation
 
+Paper: https://doi.org/10.1007/978-3-032-39388-3_41
+
 ```
 @inproceedings{phogat2026divenet,
-  title     = {DIVE-Net: Depthwise Multi-Dilation Vision Network for Efficient Underwater Image Enhancement},
-  author    = {Phogat, Sourav and Koyyada, Dinesh Kumar and Sahoo, Sujit Kumar},
-  booktitle = {International Conference on Pattern Recognition (ICPR) Workshops},
-  year      = {2026}
+  title     = {{DIVE-Net}: Depthwise Multi-dilation Vision Network for Efficient Underwater Image Enhancement},
+  author    = {Phogat, Sourav and Kumar, Koyyada Dinesh and Sahoo, Sujit Kumar},
+  booktitle = {Pattern Recognition. ICPR 2026 International Workshops},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {17114},
+  pages     = {588--600},
+  publisher = {Springer},
+  year      = {2026},
+  doi       = {10.1007/978-3-032-39388-3_41}
 }
 ```
