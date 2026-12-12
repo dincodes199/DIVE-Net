@@ -223,7 +223,7 @@ if __name__ == '__main__':
     PSNRs, SSIMs,mse = predict_save_eval(test_loader, opt_test)
 
     print("[PSNR] mean: {:.4f} std: {:.4f}".format(torch.stack(PSNRs).mean().item(), torch.stack(PSNRs).std().item()))
-    print("[SSIM] mean: {:.4f} std: {:.4f}".format(torch.stack(SSIMs).mean().item(), torch.stack(SSIMs).std().item()))
+    print("[SSIM] mean: {:.4f} std: {:.4f}".format(torch.tensor([float(s) for s in SSIMs]).mean().item(), torch.tensor([float(s) for s in SSIMs]).std().item()))
     print("[mse] mean: {:.4f} std: {:.4f}".format(torch.stack(mse).mean().item(), torch.stack(mse).std().item()))
     print("[PSNR] mean: {:.4f} std: {:.4f}".format(
     np.mean([p.item() if torch.is_tensor(p) else p for p in PSNRs]),

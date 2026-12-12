@@ -49,5 +49,5 @@ TEST:
   NUM_WORKS: 0
   SAVE_DIR: 'checkpoints'
   TEST_PS: [256, 256]
-  TEST_DIR: './Dataset/UIEB' # path to validation data
+  TEST_DIR: './Dataset/UIEB/val_data' # path to validation data
   MODE: 'FR' #FR: PSNR, SSIM; NR: UIQM, UCIQE; NFR: both;
